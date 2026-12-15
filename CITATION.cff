@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Please cite the archived preprint when using these proofs."
+title: "The last reversal with unary lengths"
+type: software
+version: "1.0"
+date-released: 2026-12-15
+repository-code: "https://github.com/mikesupo/last-reversal-unary-lengths"
+license: Apache-2.0
+authors:
+  - family-names: Moniz
+    given-names: Michael S.
+    affiliation: "Solo Artificial Intelligence Laboratory (S.A.I.L.)"
+    orcid: "https://orcid.org/0009-0002-7869-5183"
+preferred-citation:
+  type: report
+  title: "The last reversal with unary lengths"
+  version: "1.0"
+  year: 2026
+  doi: "10.5281/zenodo.25220878"
+  url: "https://zenodo.org/records/25220878"
+  license: CC-BY-NC-SA-4.0
+  publisher:
+    name: Zenodo
+  authors:
+    - family-names: Moniz
+      given-names: Michael S.
+      affiliation: "Solo Artificial Intelligence Laboratory (S.A.I.L.)"
+      orcid: "https://orcid.org/0009-0002-7869-5183"

@@ -1,0 +1,10 @@
+# Preserve deposited bytes on every platform.
+/proofs/** -text
+*.pdf binary
+*.zip binary
+*.md text eol=lf
+/proofs/*.md -text
+CITATION.cff text eol=lf
+NOTICE text eol=lf
+LICENSE text eol=lf
+SHA256SUMS text eol=lf
