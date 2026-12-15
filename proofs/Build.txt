@@ -1,0 +1,438 @@
+SHA-256 manifest verified.
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Interlacing.lean PASS 22 reports
+'PrefixArithmetic.obstruction113' depends on axioms: [propext, Quot.sound]
+'PrefixArithmetic.obstruction1114' depends on axioms: [propext, Quot.sound]
+'PrefixArithmetic.splitTwo' depends on axioms: [propext, Quot.sound]
+'PrefixArithmetic.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixArithmetic.noCarry' depends on axioms: [propext, Quot.sound]
+'PrefixArithmetic.tagChoice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixArithmetic.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixArithmetic.unitSplit' depends on axioms: [propext, Quot.sound]
+'PrefixArithmetic.pairDifference' depends on axioms: [propext, Quot.sound]
+'PrefixArithmetic.bigDifference' depends on axioms: [propext, Quot.sound]
+'PrefixArithmetic.payloadBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixArithmetic.tagBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixArithmetic.solvePacked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixArithmetic.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixArithmetic.reverseReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixArithmetic.wrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixArithmetic.mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixArithmetic.choosePairs' depends on axioms: [propext, Quot.sound]
+'PrefixArithmetic.forwardReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixArithmetic.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixArithmetic.adjacentCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixArithmetic.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+CommonMiddle.lean PASS 3 reports
+'PrefixArithmetic.commonMiddleGen' depends on axioms: [propext, Quot.sound]
+'PrefixArithmetic.bypassWrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixArithmetic.universalZBypass' depends on axioms: [propext, Classical.choice, Quot.sound]
+DoubledOrdering.lean PASS 6 reports
+'DoubledOrdering.doubledShape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoubledOrdering.doubleForward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoubledOrdering.halfPlusOne' depends on axioms: [propext, Quot.sound]
+'DoubledOrdering.doubleReverse' depends on axioms: [propext, Quot.sound]
+'DoubledOrdering.doubledReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoubledOrdering.encodedEquivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Packing.lean PASS 2 reports
+'Unary.Data.headOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unary.Data.decodeOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+Counting.lean PASS 2 reports
+'Unary.Data.unitLock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unary.Data.parityLock' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnaryWalls.lean PASS 3 reports
+'Unary.Data.wallFwd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unary.Data.wallBack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unary.Data.wallReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnaryAlternating.lean PASS 3 reports
+'Unary.Data.freeBack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unary.Data.freeFwd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unary.Data.freeReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ThreePartition.lean PASS 5 reports
+'Unary.Instance.itemsIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unary.Instance.strongWall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unary.Instance.strongAlternating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unary.Instance.sizesExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unary.Instance.sizesPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Separation.lean PASS 2 reports
+'Unary.Separation.noTriples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unary.Separation.separates' depends on axioms: [propext, Classical.choice, Quot.sound]
+DoubleCounts.lean PASS 2 reports
+'Unary.Data.halfSelection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unary.Data.doubleUnitGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ablation.lean PASS 2 reports
+'Unary.adjacentEntries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unary.noShiftAlways' depends on axioms: [propext, Classical.choice, Quot.sound]
+First group complete. 11 files, 52 selected reports.
+UnequalRows.lean PASS 2 reports
+'Unary02.unequalCountsRequireEight' depends on axioms: [propext, Quot.sound]
+'Unary02.eightCounts' does not depend on any axioms
+Building the two-row equivalence.
+RowData.lean PASS 2 reports
+'Unary.Data.rowData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unary.Data.decodeOwnHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+SplitRows.lean PASS 3 reports
+'Unary.Data.recoverSecond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unary.Data.jointInventory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unary.Data.doubledBack' depends on axioms: [propext, Classical.choice, Quot.sound]
+JoinRows.lean PASS 4 reports
+'Unary.Data.packedHead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unary.Data.joinPacked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unary.Data.doubledFwd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unary.Data.doubledRowsIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+SignedRows.lean PASS 2 reports
+'Unary.Data.signedCriterion' depends on axioms: [propext, Quot.sound]
+'Unary.Data.doubledSignedRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactGroups.lean PASS 1 reports
+'Unary.rowsToPacking' depends on axioms: [propext, Classical.choice, Quot.sound]
+PackRows.lean PASS 1 reports
+'Unary.packingToRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuxTags.lean PASS 1 reports
+'Unary.Instance.tagsMatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuxValues.lean PASS 1 reports
+'Unary.Instance.fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuxWeight.lean PASS 1 reports
+'Unary.Instance.certifyGroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuxDecode.lean PASS 2 reports
+'Unary.Instance.inventoryWeight' depends on axioms: [propext, Quot.sound]
+'Unary.Instance.auxPackingToThreePartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuxBuild.lean PASS 2 reports
+'Unary.Instance.splitInventory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unary.Instance.Atotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuxGroups.lean PASS 2 reports
+'Unary.Instance.auxPackingIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unary.Instance.evenSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuxEven.lean PASS 3 reports
+'Unary.Instance.auxForward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unary.Instance.auxReverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unary.Instance.evenIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuxPad.lean PASS 2 reports
+'Unary.Instance.plusOneIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unary.Instance.padEvenIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuxReduction.lean PASS 3 reports
+'Unary.Instance.strongDoubled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unary.Instance.doubledSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unary.Instance.doubledShape' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuxSize.lean PASS 1 reports
+'Unary.Instance.unaryBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+SourceCheck.lean PASS 6 reports
+'Unary.Source.twoReject' depends on axioms: [propext]
+'Unary.Source.fourReject' depends on axioms: [propext]
+'Unary.Source.wallIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unary.Source.freeIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unary.Source.doubledIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unary.Source.doubledShape' depends on axioms: [propext, Classical.choice, Quot.sound]
+Endpoint.lean PASS 2 reports
+'DoubledOrdering.endpointBound' depends on axioms: [propext, Quot.sound]
+'DoubledOrdering.doubleBlocked' depends on axioms: [propext, Quot.sound]
+ClaudeControls.lean PASS 10 reports
+'ClaudeFive.rejectedOut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFive.missingOut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFive.rejectedNo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFive.validOfInstance' does not depend on any axioms
+'ClaudeFive.controlOrder' depends on axioms: [propext]
+'ClaudeFive.controlCount' does not depend on any axioms
+'ClaudeFive.tight' depends on axioms: [propext]
+'ClaudeFive.tightBlocked' depends on axioms: [propext, Quot.sound]
+'ClaudeFive.wallShape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFive.freeShape' depends on axioms: [propext, Classical.choice, Quot.sound]
+Perturbation.lean PASS 3 reports
+'Unary.closedGapCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unary.gapWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unary.gapCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ClaudeFive.wallShape (v : Option Unary.Source.Record) :
+  List.count 2 (Unary.Source.wall v) = 2 ∧ ∀ (w : Int), w ∈ Unary.Source.wall v → w = 2 ∨ 4 < w
+ClaudeFive.freeShape (v : Option Unary.Source.Record) (w : Int) : w ∈ Unary.Source.free v → 4 < w
+ClaudeFive.validOfInstance (u : Unary.Instance) : Unary.Source.Valid { items := u.items, b := u.b, m := u.m }
+ClaudeFive.rejectedOut (v : Unary.Source.Record) (h : ¬Unary.Source.Valid v) :
+  Unary.Source.wall (some v) = [2, 2] ∧
+    Unary.Source.free (some v) = [5, 5, 5, 5] ∧ Unary.Source.doubled (some v) = [2, 2, 2, 2]
+ClaudeFive.missingOut :
+  Unary.Source.wall none = [2, 2] ∧ Unary.Source.free none = [5, 5, 5, 5] ∧ Unary.Source.doubled none = [2, 2, 2, 2]
+ClaudeFive.rejectedNo (v : Option Unary.Source.Record)
+  (h : ∀ (r : Unary.Source.Record), v = some r → ¬Unary.Source.Valid r) :
+  ¬Unary.Source.yes v ∧
+    ¬PrefixArithmetic.attainable (Unary.Source.wall v) ∧
+      ¬DoubledOrdering.orderable (Unary.Source.free v) ∧ ¬DoubledOrdering.orderable (Unary.Source.doubled v)
+ClaudeFive.controlOrder : DoubledOrdering.orderable [3, 4, 3, 5, 3]
+ClaudeFive.controlCount : List.count 3 [3, 4, 3, 5, 3] = 3
+ClaudeFive.tight : DoubledOrdering.orderable [2, 4, 2]
+ClaudeFive.tightBlocked : ¬DoubledOrdering.orderable ([2, 4, 2] ++ [2, 4, 2])
+Unary.gapWitness (a g : Int) (Z : List Int) (ha : 0 < a) (hg : 0 < g) (hz : ∀ (z : Int), z ∈ Z → g < z) :
+  let L := a :: (a + g) :: Z;
+  PrefixArithmetic.attainable L ∧ DoubledOrdering.orderable (L ++ L)
+Unary.gapCriterion (d a g : Int) (Z : List Int) (hd : 0 < d) (ha : 0 < a) (hz : ∀ (z : Int), z ∈ Z → 0 < z)
+  (hall : ∀ (z : Int), z ∈ a :: a :: Z → d ∣ z) (hc : 2 ≤ List.count d (a :: a :: Z)) (h0 : 0 ≤ g) (h1 : g < d) :
+  let L := a :: (a + g) :: Z;
+  (PrefixArithmetic.attainable L ↔ 0 < g) ∧ (DoubledOrdering.orderable (L ++ L) ↔ 0 < g)
+Unary.closedGapCriterion (d a g : Int) (Z : List Int) (hd : 0 < d) (ha : 0 < a) (hz : ∀ (z : Int), z ∈ Z → 0 < z)
+  (haD : d ∣ a) (hzD : ∀ (z : Int), z ∈ Z → d ∣ z) (hc : 2 ≤ List.count d Z) (h0 : 0 ≤ g) (h1 : g ≤ d) :
+  let L := a :: (a + g) :: Z;
+  (PrefixArithmetic.attainable L ↔ 0 < g ∧ g < d) ∧ (DoubledOrdering.orderable (L ++ L) ↔ 0 < g ∧ g < d)
+DoubledOrdering.endpointBound {d : Int} (hd : 0 < d) (L : List Int) (all : ∀ (x : Int), x ∈ L → d ∣ x)
+  (ok : DoubledOrdering.orderable L) : List.count d L ≤ 2
+DoubledOrdering.doubleBlocked {d : Int} (hd : 0 < d) (L : List Int) (all : ∀ (x : Int), x ∈ L → d ∣ x)
+  (two : 2 ≤ List.count d L) : ¬DoubledOrdering.orderable (L ++ L)
+structure Unary.Data : Type
+number of parameters: 0
+fields:
+  Unary.Data.b : Int
+  Unary.Data.core : List Int
+  Unary.Data.hb : 0 < self.b
+  Unary.Data.hn : 3 ≤ self.core.length
+  Unary.Data.ht : self.core.sum = self.b
+  Unary.Data.range : ∀ (x : Int), x ∈ self.core → x = -self.b ∨ 0 < x ∧ x ≤ self.b
+constructor:
+  Unary.Data.mk (b : Int) (core : List Int) (hb : 0 < b) (hn : 3 ≤ core.length) (ht : core.sum = b)
+    (range : ∀ (x : Int), x ∈ core → x = -b ∨ 0 < x ∧ x ≤ b) : Unary.Data
+def Unary.Data.walls : Unary.Data → List Int :=
+fun g => g.flat ++ g.work 1 ++ [2, 2]
+def Unary.Data.inBand : Int → List Int → Prop :=
+fun b u => ∀ (i : Nat), i ≤ u.length → 0 ≤ Unary.pref u i ∧ Unary.pref u i ≤ b
+def DoubledOrdering.orderable : List Int → Prop :=
+fun M => ∃ w, w.Perm M ∧ DoubledOrdering.accepts 0 w
+def DoubledOrdering.accepts : Int → List Int → Prop :=
+fun x x_1 =>
+  List.brecOn (motive := fun x => Int → Prop) x_1
+    (fun x f x_2 =>
+      (match (motive := Int → (x : List Int) → List.below (motive := fun x => Int → Prop) x → Prop) x_2, x with
+        | r, [] => fun x => r = 0
+        | r, x :: xs => fun x_3 => (xs ≠ [] → 0 < x - r) ∧ x_3.1 (x - r))
+        f)
+    x
+Unary.Data.doubledSignedRows (g : Unary.Data) :
+  DoubledOrdering.orderable (g.walls ++ g.walls) ↔
+    ∃ u v, (u ++ v).Perm (g.core ++ g.core) ∧ u.length = v.length ∧ Unary.Data.inBand g.b u ∧ Unary.Data.inBand g.b v
+Unary.Data.recoverSecond (g : Unary.Data) (a c : List Int) (p : (a ++ c).Perm (g.walls ++ g.walls))
+  (la : a.length = g.walls.length) (lc : c.length = g.walls.length) (hs : a.sum = c.sum)
+  (hi : PrefixArithmetic.interlaces a c) : ∃ d, d.b = g.b ∧ d.n = g.n ∧ c.Perm d.walls ∧ d.pack
+Unary.Data.doubledRowsIff (g : Unary.Data) : DoubledOrdering.orderable (g.walls ++ g.walls) ↔ g.packedRows
+structure Unary.Instance : Type
+number of parameters: 0
+fields:
+  Unary.Instance.items : List Int
+  Unary.Instance.b : Int
+  Unary.Instance.m : Nat
+  Unary.Instance.hb : 0 < self.b
+  Unary.Instance.hm : 0 < self.m
+  Unary.Instance.len : self.items.length = 3 * self.m
+  Unary.Instance.total : self.items.sum = ↑self.m * self.b
+  Unary.Instance.sizes : ∀ (x : Int), x ∈ self.items → self.b < 4 * x ∧ 2 * x < self.b
+constructor:
+  Unary.Instance.mk (items : List Int) (b : Int) (m : Nat) (hb : 0 < b) (hm : 0 < m) (len : items.length = 3 * m)
+    (total : items.sum = ↑m * b) (sizes : ∀ (x : Int), x ∈ items → b < 4 * x ∧ 2 * x < b) : Unary.Instance
+def Unary.threePartition : List Int → Int → Prop :=
+fun xs b => ∃ w, w.Perm xs ∧ Unary.triples b w
+def Unary.triples : Int → List Int → Prop :=
+fun b x =>
+  List.brecOn x fun x f =>
+    (match (motive := (x : List Int) → List.below x → Prop) x with
+      | [] => fun x => True
+      | x :: y :: z :: zs => fun x_1 => x + y + z = b ∧ x_1.2.2.1
+      | x => fun x => False)
+      f
+def Unary.Instance.doubledOutput : Unary.Instance → List Int :=
+fun u => u.rowData.walls ++ u.rowData.walls
+def Unary.Instance.rowData : Unary.Instance → Unary.Data :=
+fun u => u.padded.aux ⋯
+def Unary.Instance.padded : Unary.Instance → Unary.Instance :=
+fun u => if u.m % 2 = 0 then u else u.plusOne
+def Unary.Instance.aux : (u : Unary.Instance) → u.m % 2 = 0 → Unary.Data :=
+fun u he => { b := u.B, core := u.A ++ List.replicate (u.s - 1) (-u.B), hb := ⋯, hn := ⋯, ht := ⋯, range := ⋯ }
+def Unary.Instance.A : Unary.Instance → List Int :=
+fun u => List.map u.val u.allItems
+def Unary.Instance.val : Unary.Instance → Unary.Instance.Item → Int :=
+fun u a => u.M * Unary.Instance.lead a + u.J * u.code a + u.low a
+def Unary.Instance.plusOne : Unary.Instance → Unary.Instance :=
+fun u => { items := u.scaled, b := 30 * u.b, m := u.m + 1, hb := ⋯, hm := ⋯, len := ⋯, total := ⋯, sizes := ⋯ }
+def Unary.Instance.extras : Unary.Instance → List Int :=
+fun u => [10 * u.b + u.shift, 10 * u.b + u.shift, 10 * u.b - 2 * u.shift]
+def Unary.Instance.shift : Unary.Instance → Int :=
+fun u => 1 - u.b % 3
+def Unary.Instance.s : Unary.Instance → Nat :=
+fun u => 13 * u.m / 2
+def Unary.Instance.B : Unary.Instance → Int :=
+fun u => 16 * u.M + 8 * u.b
+def Unary.Instance.M : Unary.Instance → Int :=
+fun u => 100 * (u.J * u.top)
+def Unary.Instance.J : Unary.Instance → Int :=
+fun u => 100 * (u.b + 1)
+def Unary.Instance.top : Unary.Instance → Int :=
+fun u => 14 * u.D3 + u.D2
+def Unary.Instance.F : Unary.Instance → Nat → Int :=
+fun u i => 10 * u.D3 + 4 * (u.D2 * (↑i + 1)) + (↑i + 1) * (↑i + 1)
+def Unary.Instance.site : Unary.Instance → Nat → List Unary.Instance.Item :=
+fun u i =>
+  [Unary.Instance.Item.U (u.z i), Unary.Instance.Item.C i true, Unary.Instance.Item.C i false,
+    Unary.Instance.Item.V i true, Unary.Instance.Item.V i false]
+def Unary.Instance.allItems : Unary.Instance → List Unary.Instance.Item :=
+fun u => List.flatMap u.site u.idx
+def Unary.Instance.labels : Unary.Instance → List Int :=
+fun u => u.items ++ List.replicate u.m 0
+def Unary.HasExactPacking : List Int → Int → Prop :=
+fun A B => ∃ ts, ts.flatten.Perm A ∧ Unary.groups B ts
+def Unary.groups : Int → List (List Int) → Prop :=
+fun B ts => ∀ (t : List Int), t ∈ ts → t.sum = B ∧ ∀ (x : Int), x ∈ t → 0 < x
+def Unary.Data.packedRows : Unary.Data → Prop :=
+fun g =>
+  ∃ d e, d.b = g.b ∧ e.b = g.b ∧ d.n = g.n ∧ e.n = g.n ∧ (d.core ++ e.core).Perm (g.core ++ g.core) ∧ d.pack ∧ e.pack
+def Unary.Data.pack : Unary.Data → Prop :=
+fun g => ∃ z, z.Perm g.core ∧ ∀ (j : Nat), j ≤ z.length → 0 ≤ Unary.pref z j ∧ Unary.pref z j ≤ g.b
+def PrefixArithmetic.attainable : List Int → Prop :=
+fun L => ∃ A B, A.Perm L ∧ B.Perm L ∧ PrefixArithmetic.interlaces A B
+def PrefixArithmetic.interlaces : List Int → List Int → Prop :=
+fun A B =>
+  ∀ (j : Nat),
+    0 < j → j < A.length → (List.take j A).sum < (List.take j B).sum ∧ (List.take j B).sum < (List.take (j + 1) A).sum
+structure Unary.Source.Record : Type
+number of parameters: 0
+fields:
+  Unary.Source.Record.items : List Int
+  Unary.Source.Record.b : Int
+  Unary.Source.Record.m : Nat
+constructor:
+  Unary.Source.Record.mk (items : List Int) (b : Int) (m : Nat) : Unary.Source.Record
+def Unary.Source.Valid : Unary.Source.Record → Prop :=
+fun v =>
+  0 < v.b ∧
+    0 < v.m ∧ v.items.length = 3 * v.m ∧ v.items.sum = ↑v.m * v.b ∧ ∀ (x : Int), x ∈ v.items → v.b < 4 * x ∧ 2 * x < v.b
+def Unary.Source.yes : Option Unary.Source.Record → Prop :=
+fun x =>
+  match x with
+  | none => False
+  | some v => Unary.Source.Valid v ∧ Unary.threePartition v.items v.b
+def Unary.Source.total : (Unary.Instance → List Int) → List Int → Option Unary.Source.Record → List Int :=
+fun f reject x =>
+  match x with
+  | none => reject
+  | some v => if h : Unary.Source.Valid v then f (Unary.Source.ofValid v h) else reject
+def Unary.Source.wall : Option Unary.Source.Record → List Int :=
+Unary.Source.total (fun u => u.encode.walls) [2, 2]
+def Unary.Source.free : Option Unary.Source.Record → List Int :=
+Unary.Source.total (fun u => u.encode.free) [5, 5, 5, 5]
+def Unary.Source.doubled : Option Unary.Source.Record → List Int :=
+Unary.Source.total Unary.Instance.doubledOutput [2, 2, 2, 2]
+def Unary.Source.shape : List Int → Prop :=
+fun xs => List.count 2 xs = 4 ∧ (∀ (x : Int), List.count x xs % 2 = 0) ∧ ∀ (x : Int), x ∈ xs → x = 2 ∨ 4 < x
+Unary.Source.twoReject : ¬PrefixArithmetic.attainable [2, 2]
+Unary.Source.fourReject (x : Int) : ¬DoubledOrdering.orderable [x, x, x, x]
+Unary.Source.wallIff (v : Option Unary.Source.Record) :
+  Unary.Source.yes v ↔ PrefixArithmetic.attainable (Unary.Source.wall v)
+Unary.Source.freeIff (v : Option Unary.Source.Record) :
+  Unary.Source.yes v ↔ DoubledOrdering.orderable (Unary.Source.free v)
+Unary.Source.doubledIff (v : Option Unary.Source.Record) :
+  Unary.Source.yes v ↔ DoubledOrdering.orderable (Unary.Source.doubled v)
+Unary.Source.doubledShape (v : Option Unary.Source.Record) : Unary.Source.shape (Unary.Source.doubled v)
+Unary.Instance.strongWall (u : Unary.Instance) :
+  Unary.threePartition u.items u.b ↔ PrefixArithmetic.attainable u.encode.walls
+Unary.Instance.strongAlternating (u : Unary.Instance) :
+  Unary.threePartition u.items u.b ↔ DoubledOrdering.orderable u.encode.free
+def Unary.Instance.capMarks : Int → Int → Int :=
+fun m b => 4 * (53 * m * Unary.Instance.capX m b) + 10
+def Unary.Instance.capX : Int → Int → Int :=
+fun m b => 30 * (53 * m) * Unary.Instance.capB m b + (10 * (53 * m) + 2)
+def Unary.Instance.capB : Int → Int → Int :=
+fun m b => 16 * (100 * (3000 * (b + 1) * Unary.Instance.capTop (8 * m))) + 240 * b
+def Unary.Instance.capTop : Int → Int :=
+fun r => 14 * (r * r * r) + r * r
+Unary.rowsToPacking (g : Unary.Data) (hr : g.packedRows) :
+  Unary.HasExactPacking (List.filter Unary.positive g.core ++ List.filter Unary.positive g.core) g.b
+Unary.packingToRows (g : Unary.Data) (a : List Int) (s : Nat) (hp : 0 < s)
+  (core : g.core = a ++ List.replicate (s - 1) (-g.b)) (ts us : List (List Int)) (ht : Unary.groups g.b ts)
+  (hu : Unary.groups g.b us) (nt : ts ≠ []) (nu : us ≠ []) (pn : ts.length + us.length = 2 * s)
+  (balance : ts.flatten.length + ts.length = us.flatten.length + us.length)
+  (hall : (ts.flatten ++ us.flatten).Perm (a ++ a)) : DoubledOrdering.orderable (g.walls ++ g.walls)
+Unary.Instance.certifyGroup (u : Unary.Instance) (w : List Unary.Instance.Item)
+  (ok : ∀ (a : Unary.Instance.Item), a ∈ w → u.good a) (hs : (List.map u.val w).sum = u.B) : u.certified w
+Unary.Instance.inventoryWeight (u : Unary.Instance) (x : Int) :
+  (List.map (u.weight x) (u.allItems ++ u.allItems)).sum = 4 * ↑(List.count x u.items)
+Unary.Instance.auxPackingIff (u : Unary.Instance) :
+  Unary.HasExactPacking (u.A ++ u.A) u.B ↔ Unary.threePartition u.items u.b
+Unary.Instance.padEvenIff (u : Unary.Instance) :
+  Unary.threePartition u.items u.b ↔ Unary.threePartition u.padded.items u.padded.b
+Unary.Instance.strongDoubled (u : Unary.Instance) :
+  Unary.threePartition u.items u.b ↔ DoubledOrdering.orderable u.doubledOutput
+Unary.Instance.doubledShape (u : Unary.Instance) :
+  (∀ (x : Int), List.count x u.doubledOutput % 2 = 0) ∧
+    ∀ (x : Int), x ∈ u.doubledOutput → x = 2 ∨ 4 < x ∧ x ≤ 2 * u.rowData.X
+Unary.Instance.doubledSize (u : Unary.Instance) :
+  u.doubledOutput.length = 106 * u.padded.m + 4 ∧
+    List.count 2 u.doubledOutput = 4 ∧ u.doubledOutput.sum = 4 * (↑u.rowData.n * u.rowData.X) + 10
+Unary.Instance.unaryBound (u : Unary.Instance) :
+  u.doubledOutput.length ≤ 106 * (u.m + 1) + 4 ∧ u.doubledOutput.sum ≤ Unary.Instance.capMarks (↑u.m) u.b
+Clean build complete. 32 proof modules, 106 selected reports.
+case  0 no record         | wall   2 entries, same list: True | free   4, same list: True | doubled   4, same multiset: True, shape: True
+case  1 valid             | wall  10 entries, same list: True | free   8, same list: True | doubled 216, same multiset: True, shape: True
+case  2 valid             | wall  18 entries, same list: True | free  16, same list: True | doubled 216, same multiset: True, shape: True
+case  3 valid             | wall  26 entries, same list: True | free  24, same list: True | doubled 428, same multiset: True, shape: True
+case  4 valid             | wall  10 entries, same list: True | free   8, same list: True | doubled 216, same multiset: True, shape: True
+case  5 b = 0             | wall   2 entries, same list: True | free   4, same list: True | doubled   4, same multiset: True, shape: True
+case  6 b < 0             | wall   2 entries, same list: True | free   4, same list: True | doubled   4, same multiset: True, shape: True
+case  7 m = 0             | wall   2 entries, same list: True | free   4, same list: True | doubled   4, same multiset: True, shape: True
+case  8 wrong length      | wall   2 entries, same list: True | free   4, same list: True | doubled   4, same multiset: True, shape: True
+case  9 wrong length      | wall   2 entries, same list: True | free   4, same list: True | doubled   4, same multiset: True, shape: True
+case 10 wrong total       | wall   2 entries, same list: True | free   4, same list: True | doubled   4, same multiset: True, shape: True
+case 11 item below b/4    | wall   2 entries, same list: True | free   4, same list: True | doubled   4, same multiset: True, shape: True
+case 12 item equal to b/4 | wall   2 entries, same list: True | free   4, same list: True | doubled   4, same multiset: True, shape: True
+case 13 item equal to b/2 | wall   2 entries, same list: True | free   4, same list: True | doubled   4, same multiset: True, shape: True
+case 14 negative item     | wall   2 entries, same list: True | free   4, same list: True | doubled   4, same multiset: True, shape: True
+case 15 zero item         | wall   2 entries, same list: True | free   4, same list: True | doubled   4, same multiset: True, shape: True
+all 16 cases agree: True | 1316 entries compared
+Encoder agreement on 284 archived inputs and five additional controls.
+289 inputs, 103 odd before padding, 186 even, 76416 target entries, largest list 6788
+Padded inputs, numerical parameters, both inventories, shape and polynomial bound matched.
+Comparison is by multiset. Lean groups by index. Python groups by item type.
+PASS.
+Python 3.12.14
+separate.py
+Claude converse. No triple through 14. Source NO. Wall NO by strongWall.
+L = (18482, 18482, 18482, 18482, 18482, 18482, 18482, 18482, 18482, 18482, 18482, 18482, 23165, 23525, 23885, 24245, 24605, 24605, 25325, 25325, 26765, 125, 125, 90, 2, 2)
+w = (18482, 23165, 18482, 23885, 18482, 26765, 18482, 125, 18482, 23165, 18482, 25325, 18482, 25325, 18482, 125, 18482, 23525, 18482, 23525, 18482, 26765, 18482, 90, 2, 2, 2, 2, 90, 18482, 24605, 18482, 24605, 18482, 24605, 18482, 125, 18482, 25325, 18482, 24245, 18482, 24245, 18482, 125, 18482, 25325, 18482, 24605, 18482, 23885, 18482)
+Residuals = (0, 18482, 4683, 13799, 10086, 8396, 18369, 113, 12, 18470, 4695, 13787, 11538, 6944, 18381, 101, 24, 18458, 5067, 13415, 10110, 8372, 18393, 89, 1, 1, 1, 1, 1, 89, 18393, 6212, 12270, 12335, 6147, 18458, 24, 101, 18381, 6944, 11538, 12707, 5775, 18470, 12, 113, 18369, 6956, 11526, 13079, 5403, 18482, 0)
+Direct doubled-order check PASS.
+ablation.py
+First false positive (4, 4, 4, 4, 4, 6) target 13 orders ([2, 85, 2, 86, 3202, 3202, 3202, 3202, 3202, 3202, 3202, 3202, 4165, 4165, 4165, 4165, 4165, 4645], [86, 2, 2, 3202, 3202, 3202, 3202, 3202, 3202, 3202, 3202, 4165, 4165, 4165, 4165, 4165, 4645, 85])
+Removing the -3n shift. False positives 11 of 11 NO cases in Claude's two stated ranges.
+doubled_unary.py
+Source (13, 14, 15, 16, 17, 17, 19, 19, 23) 51 NO m after padding 4 possible bins 55 final length 428
+Source (4, 4, 4, 4, 4, 6, 6, 6, 7) 15 NO m after padding 4 possible bins 50 final length 428
+Source (4, 5, 6, 4, 5, 6) 15 YES m after padding 2 possible bins 26 final length 216
+Source (4, 5, 6, 4, 5, 6, 4, 5, 6) 15 YES m after padding 4 possible bins 51 final length 428
+All possible bin types and exact packing of doubled items agree for 284 sources. 230 YES witnesses checked in the final recurrence and 54 NO at packing stage.
+No exhaustive final-order search on these long lists. See AuxReduction.lean for the general result.
+PASS.
+check02.py
+Neon even YES | source ((4, 4, 7), (5, 5, 5)) | 556,466,4444 (16, 8, 2) | packing True
+Neon corrected YES | source ((4, 4, 7), (4, 5, 6)) | 556,466,4444 (16, 8, 2) | packing True
+Replacement even NO | source NO | 556,466,4444 (16, 8, 0) | packing False
+Odd NO with a triple | source NO | 556,466,4444 (32, 16, 2) | packing False
+Page 7 source, auxiliary encoding | source NO | 556,466,4444 (32, 16, 7) | packing False
+m=8 | decoded group counts [(53, Counter({3: 53})), (51, Counter({3: 43, 4: 8}))]
+Length 852 | first and last 2 2 | ordinary resets by parity 50 52 | minimum proper residual 1 | final 0
+PASS
+gap_check.py
+Closed gap interval: 1620 parameter choices, 900 YES and 720 NO in each problem.
+(2, 2, 6, 6) fixed False free False maximum reversals from prefix chains 4
+(2, 2, 6, 7) fixed True free True maximum reversals from prefix chains 5
+(2, 2, 6, 8) fixed False free False maximum reversals from prefix chains 4
+PASS.
+sweep.py
+1. Realization (exact arithmetic)
+  page 6, ten walls                  k 10 | floors in (0,1) True | differ on every wall True | balance True | leads 18 | reversals 17 (2k-3 = 17)
+  Theorem 1 YES, items (4,5,6)x2     k 18 | floors in (0,1) True | differ on every wall True | balance True | leads 34 | reversals 33 (2k-3 = 33)
+2. Fallback 2k - 4 for lists (2, 2, V) with every entry of V above 2
+  page 7, 26 walls (NO instance)     k 26 | floors in (0,1) True | differ on every wall True | balance True | leads 49 | reversals 48 (2k-3 = 49)
+  (2,2,5,5,5,10)                     k  6 | floors in (0,1) True | differ on every wall True | balance True | leads 9 | reversals 8 (2k-3 = 9)
+  (2,2)                              k  2 | floors in (0,1) True | differ on every wall True | balance True | leads 1 | reversals 0 (2k-3 = 1)
+3. Upper bound and prefix structure on random balanced floors; maximum by brute force for short lists
+  L = [2, 2, 5] | interlacing pair exists: False | longest alternating chain 3 so maximum reversals 2 (2k-3 = 3 )| most seen in 200 random balanced pairs: 2
+  L = [1, 1, 1] | interlacing pair exists: False | longest alternating chain 2 so maximum reversals 1 (2k-3 = 3 )| most seen in 200 random balanced pairs: 1
+  L = [2, 2, 5, 7] | interlacing pair exists: False | longest alternating chain 5 so maximum reversals 4 (2k-3 = 5 )| most seen in 200 random balanced pairs: 3
+  L = [1, 2, 3, 4] | interlacing pair exists: True | longest alternating chain 6 so maximum reversals 5 (2k-3 = 5 )| most seen in 200 random balanced pairs: 4
+  L = [2, 2, 5, 5, 5] | interlacing pair exists: False | longest alternating chain 7 so maximum reversals 6 (2k-3 = 7 )| most seen in 200 random balanced pairs: 4
+  L = [3, 3, 3, 3] | interlacing pair exists: False | longest alternating chain 3 so maximum reversals 2 (2k-3 = 5 )| most seen in 200 random balanced pairs: 2
+  L = [2, 2, 6, 7, 9] | interlacing pair exists: True | longest alternating chain 8 so maximum reversals 7 (2k-3 = 7 )| most seen in 200 random balanced pairs: 4
+  L = [1, 1, 2, 3, 5] | interlacing pair exists: False | longest alternating chain 7 so maximum reversals 6 (2k-3 = 7 )| most seen in 200 random balanced pairs: 5
+  further 200 random lists of 2 to 9 walls: every leader's active length is a proper prefix sum of its own order, lengths increase strictly, at most 2k-3 reversals; matched-supply comparison agrees at every sample
+All page 12 checks passed.
+Python checks complete.
